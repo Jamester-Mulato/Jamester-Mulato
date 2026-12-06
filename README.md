@@ -67,6 +67,5 @@ the entrance, and browse assistance programmes.
 
 ## Currently
 
-Looking for software engineering work where I can keep building products that
-people use in the real world. The fastest way to see how I work is to open one
+Building FareFair and Tahanan. The fastest way to see how I work is to open one
 of the repositories above and follow its README.
